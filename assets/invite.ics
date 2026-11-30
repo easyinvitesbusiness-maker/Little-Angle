@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invite//TA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:muhurtham-20261214@sucheendhiran-sabarijothi
+DTSTAMP:20261130T000000Z
+DTSTART:20261214T010000Z
+DTEND:20261214T020000Z
+SUMMARY:சுசீந்திரன் ❖ சபரி ஜோதி –
+  திருமணம்
+LOCATION:ஸ்ரீ குழந்தை வேலாயுத சுவ
+ ாமி மலைக்கோவில்\, மங்கலம் ரோ
+ டு\, திருப்பூர்
+DESCRIPTION:சுபமுகூர்த்தம்: 14.12.2026 தி
+ ங்கட்கிழமை காலை 6.30 – 7.30
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:நாளை திருமணம்
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reception-20261214@sucheendhiran-sabarijothi
+DTSTAMP:20261130T000000Z
+DTSTART:20261214T123000Z
+DTEND:20261214T150000Z
+SUMMARY:சுசீந்திரன் ❖ சபரி ஜோதி –
+  வரவேற்பு
+LOCATION:G.V. கலையரங்கம்\, ஏரிப்பாளை
+ யம்\, உடுமலை
+DESCRIPTION:வரவேற்பு: 14.12.2026 திங்கட்க
+ ிழமை மாலை 6.00 – 8.30
+END:VEVENT
+END:VCALENDAR
